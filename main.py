@@ -629,4 +629,4 @@ async def add_template(interaction: discord.Interaction, template_name: str):
     await interaction.followup.send(f"✅ Template **{template_name}** applied successfully!", ephemeral=True)
 
 # ================= RUN BOT =================
-bot.run("MTQ3MjU5MTk0Mjg4NTA1MjQ3OQ.GaqMeA.ilIKLAHGLY0toWsxzlQW3Gc4REC6rOkqxJZi6Q")  # <-- PUT YOUR BOT TOKEN HERE
+bot.run("MTQ3MjU5MTk0Mjg4NTA1MjQ3OQ.GU6nNS.w36Eu9YsRzHkmwqA8H_lJwHC0A-88vUE-d5d4c")  # <-- PUT YOUR BOT TOKEN HERE
